@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Durga Prasad | AI Developer</title>
+<meta name="description" content="Durga Prasad, AI Developer in Hyderabad. Building AI assistants, agents and RAG applications with Python and Java.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0e1016;
+    --panel: #161924;
+    --line: #262a38;
+    --text: #e8e9ee;
+    --muted: #9aa0b2;
+    --accent: #7c6cff;
+    --lime: #c8f560;
+    --max: 1040px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Inter", system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  h1, h2, h3 { font-family: "Space Grotesk", system-ui, sans-serif; margin: 0; line-height: 1.15; }
+  a { color: inherit; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  header { position: sticky; top: 0; background: rgba(14, 16, 22, .85); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); z-index: 10; }
+  .bar { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+  .brand { font-family: "Space Grotesk", sans-serif; font-weight: 700; text-decoration: none; font-size: 1.1rem; }
+  .brand span { color: var(--lime); }
+  nav a { text-decoration: none; color: var(--muted); margin-left: 22px; font-size: .95rem; }
+  nav a:hover { color: var(--text); }
+
+  .hero { padding: 96px 0 72px; }
+  .tag { display: inline-block; font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: var(--lime); border: 1px solid var(--line); padding: 6px 12px; border-radius: 999px; }
+  .hero h1 { font-size: clamp(2.4rem, 6vw, 4rem); margin: 22px 0 18px; }
+  .hero h1 em { font-style: normal; color: var(--accent); }
+  .hero p { color: var(--muted); font-size: 1.15rem; max-width: 36em; margin: 0; }
+  .actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 32px; }
+  .btn { padding: 13px 22px; border-radius: 999px; text-decoration: none; font-weight: 600; }
+  .btn-main { background: var(--accent); color: #fff; }
+  .btn-line { border: 1.5px solid var(--line); }
+  .btn:hover { opacity: .9; }
+
+  section { padding: 72px 0; border-top: 1px solid var(--line); }
+  section h2 { font-size: clamp(1.7rem, 3.5vw, 2.3rem); margin-bottom: 28px; }
+  .grid { display: grid; gap: 18px; grid-template-columns: repeat(3, 1fr); }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+  .card h3 { font-size: 1.15rem; margin-bottom: 8px; }
+  .card p { color: var(--muted); margin: 0; font-size: .96rem; }
+  .card .label { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--lime); display: block; margin-bottom: 12px; }
+
+  .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+  .skills span { background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; font-size: .93rem; }
+
+  .about { display: grid; grid-template-columns: 1.2fr .8fr; gap: 40px; }
+  .about p { color: var(--muted); margin: 0 0 14px; }
+  .facts { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  .facts li { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; }
+  .facts b { display: block; }
+  .facts span { color: var(--muted); font-size: .92rem; }
+
+  .contact { text-align: center; }
+  .contact p { color: var(--muted); margin: 0 auto 26px; max-width: 30em; }
+
+  footer { padding: 28px 0 40px; color: var(--muted); font-size: .88rem; text-align: center; border-top: 1px solid var(--line); }
+
+  @media (max-width: 800px) {
+    .grid, .about { grid-template-columns: 1fr; }
+    nav a { margin-left: 14px; }
+    nav a.hide-sm { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">Durga<span>.</span></a>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a class="hide-sm" href="#skills">Skills</a>
+      <a class="hide-sm" href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <span class="tag">AI Developer · Hyderabad</span>
+    <h1>Hi, I'm Durga Prasad.<br>I build <em>AI that does real work.</em></h1>
+    <p>Junior AI Developer at Neyah Digital Solutions. I build AI assistants, agents and RAG applications with Python and Java, and help create hands-on tech courses for developers.</p>
+    <div class="actions">
+      <a class="btn btn-main" href="#projects">See my projects</a>
+      <a class="btn btn-line" href="#contact">Get in touch</a>
+    </div>
+  </div>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="label">Agentic AI</span>
+          <h3>OnCoCopilot</h3>
+          <p>An agentic AI assistant built at Neyah Digital that answers questions and takes actions using tools and company knowledge.</p>
+        </article>
+        <article class="card">
+          <span class="label">Agentic AI</span>
+          <h3>ShopWise</h3>
+          <p>An AI shopping assistant that helps users find and compare products through natural conversation.</p>
+        </article>
+        <article class="card">
+          <span class="label">RAG</span>
+          <h3>Company Knowledge Assistant</h3>
+          <p>A retrieval-augmented assistant built with LangChain that answers from internal documents with sources.</p>
+        </article>
+        <article class="card">
+          <span class="label">Java</span>
+          <h3>Spring Boot course projects</h3>
+          <p>Backend projects for developer courses, built with Spring Boot and AI coding tools.</p>
+        </article>
+        <article class="card">
+          <span class="label">Cloud</span>
+          <h3>AWS course projects</h3>
+          <p>Hands-on projects and documentation for an AWS certification course.</p>
+        </article>
+        <article class="card">
+          <span class="label">Web</span>
+          <h3>Website deployments</h3>
+          <p>Static websites hosted on GitHub Pages with custom domains, DNS setup and HTTPS.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>Python</span>
+        <span>Java</span>
+        <span>Spring Boot</span>
+        <span>LangChain</span>
+        <span>RAG</span>
+        <span>AI Agents</span>
+        <span>Prompt Engineering</span>
+        <span>Streamlit</span>
+        <span>AWS</span>
+        <span>Git &amp; GitHub</span>
+        <span>HTML &amp; CSS</span>
+        <span>Claude &amp; OpenAI APIs</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <h2>About me</h2>
+        <p>I started at Neyah Digital Solutions as an intern and grew into a Junior AI Developer. My work covers building AI projects, researching new AI tools, creating course projects and helping students debug their code across versions.</p>
+        <p>I enjoy turning new AI ideas into working software and explaining them simply.</p>
+      </div>
+      <ul class="facts">
+        <li><b>Junior AI Developer</b><span>Neyah Digital Solutions, Hyderabad</span></li>
+        <li><b>B.E. Computer Science &amp; Engineering</b><span>Saveetha (SIMATS), Chennai, 2022</span></li>
+        <li><b>Based in</b><span>Hyderabad, Telangana, India</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Let's work together</h2>
+      <p>Open to AI development projects, collaborations and new opportunities.</p>
+      <div class="actions" style="justify-content:center">
+        <a class="btn btn-main" href="mailto:your-email@example.com">Email me</a>
+        <a class="btn btn-line" href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-line" href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © <span id="year"></span> Durga Prasad
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
