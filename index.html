@@ -51,4 +51,151 @@
   .btn:hover { opacity: .9; }
 
   section { padding: 72px 0; border-top: 1px solid var(--line); }
-  section h2 {
+  section h2 { font-size: clamp(1.7rem, 3.5vw, 2.3rem); margin-bottom: 28px; }
+  .grid { display: grid; gap: 18px; grid-template-columns: repeat(3, 1fr); }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+  .card h3 { font-size: 1.15rem; margin-bottom: 8px; }
+  .card p { color: var(--muted); margin: 0; font-size: .96rem; }
+  .card .label { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--lime); display: block; margin-bottom: 12px; }
+
+  .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+  .skills span { background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; font-size: .93rem; }
+
+  .about { display: grid; grid-template-columns: 1.2fr .8fr; gap: 40px; }
+  .about p { color: var(--muted); margin: 0 0 14px; }
+  .facts { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  .facts li { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; }
+  .facts b { display: block; }
+  .facts span { color: var(--muted); font-size: .92rem; }
+
+  .contact { text-align: center; }
+  .contact p { color: var(--muted); margin: 0 auto 26px; max-width: 30em; }
+
+  footer { padding: 28px 0 40px; color: var(--muted); font-size: .88rem; text-align: center; border-top: 1px solid var(--line); }
+
+  @media (max-width: 800px) {
+    .grid, .about { grid-template-columns: 1fr; }
+    nav a { margin-left: 14px; }
+    nav a.hide-sm { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">Durga<span>.</span></a>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a class="hide-sm" href="#skills">Skills</a>
+      <a class="hide-sm" href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <span class="tag">Python AI Developer · Hyderabad</span>
+    <h1>Hi, I'm Durga Prasad.<br>I build <em>AI that does real work.</em></h1>
+    <p>Junior AI Developer at Neyah Digital Solutions. I build AI assistants, agents and RAG applications in Python, and help create hands-on AI courses for developers.</p>
+    <div class="actions">
+      <a class="btn btn-main" href="#projects">See my projects</a>
+      <a class="btn btn-line" href="#contact">Get in touch</a>
+    </div>
+  </div>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="label">Agentic AI</span>
+          <h3>OnCoCopilot</h3>
+          <p>An agentic AI assistant built at Neyah Digital that answers questions and takes actions using tools and company knowledge.</p>
+        </article>
+        <article class="card">
+          <span class="label">Agentic AI</span>
+          <h3>ShopWise</h3>
+          <p>An AI shopping assistant that helps users find and compare products through natural conversation.</p>
+        </article>
+        <article class="card">
+          <span class="label">RAG</span>
+          <h3>Company Knowledge Assistant</h3>
+          <p>A retrieval-augmented assistant built with LangChain that answers from internal documents with sources.</p>
+        </article>
+        <article class="card">
+          <span class="label">Python · AI</span>
+          <h3>AI course projects</h3>
+          <p>Python projects and demo apps for hands-on AI courses, including Claude AI and RAG with LangChain.</p>
+        </article>
+        <article class="card">
+          <span class="label">Python · Streamlit</span>
+          <h3>AI demo apps</h3>
+          <p>Interactive Streamlit apps that let users try AI assistants and RAG pipelines in the browser.</p>
+        </article>
+        <article class="card">
+          <span class="label">Web</span>
+          <h3>Website deployments</h3>
+          <p>Static websites hosted on GitHub Pages with custom domains, DNS setup and HTTPS.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>Python</span>
+        <span>LangChain</span>
+        <span>RAG</span>
+        <span>AI Agents</span>
+        <span>Prompt Engineering</span>
+        <span>Streamlit</span>
+        <span>Docker</span>
+        <span>Git</span>
+        <span>GitHub</span>
+        <span>HTML &amp; CSS</span>
+        <span>Claude &amp; OpenAI APIs</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <h2>About me</h2>
+        <p>I started at Neyah Digital Solutions as an intern and grew into a Junior AI Developer. My work covers building AI projects, researching new AI tools, creating course projects and helping students debug their code across versions.</p>
+        <p>I enjoy turning new AI ideas into working software and explaining them simply.</p>
+      </div>
+      <ul class="facts">
+        <li><b>Junior AI Developer (Python)</b><span>Neyah Digital Solutions, Hyderabad</span></li>
+        <li><b>B.E. Computer Science &amp; Engineering</b><span>Saveetha (SIMATS), Chennai, 2022</span></li>
+        <li><b>Based in</b><span>Hyderabad, Telangana, India</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Let's work together</h2>
+      <p>Open to AI development projects, collaborations and new opportunities.</p>
+      <div class="actions" style="justify-content:center">
+        <a class="btn btn-main" href="mailto:ydurgaprasad555@gmail.com">Email me</a>
+        <a class="btn btn-line" href="https://www.linkedin.com/in/yampalla-durga-prasad-023a64260/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-line" href="https://github.com/Durga2421" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © <span id="year"></span> Durga Prasad
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
